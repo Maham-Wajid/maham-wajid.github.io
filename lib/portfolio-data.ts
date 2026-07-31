@@ -30,7 +30,7 @@ export const siteConfig = {
   github: "https://github.com/Maham-Wajid",
   linkedin: "https://www.linkedin.com/in/maham-wajid/",
   cvPath: "/resume/Maham-Wajid-CV.pdf",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://maham-wajid.vercel.app",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://maham-wajid-github-io.vercel.app",
   portraits: {
     avatar: "/images/portraits/maham-avatar.png",
     professional: "/images/portraits/maham-professional-cutout.png",
