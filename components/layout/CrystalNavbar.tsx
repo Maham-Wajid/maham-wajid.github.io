@@ -24,8 +24,8 @@ export function CrystalNavbar() {
   }, [open]);
 
   return (
-    <header className="sticky top-0 z-50 px-3 pt-3 md:px-5 md:pt-4">
-      <div className="glass-panel glass-panel-strong neon-edge mx-auto flex max-w-[1200px] items-center justify-between gap-3 rounded-full px-3 py-2 md:px-4">
+    <header className="sticky top-0 z-50 px-5 pt-3 md:px-6 md:pt-4">
+      <div className="glass-panel glass-panel-strong neon-edge mx-auto flex w-full items-center justify-between gap-3 rounded-full px-3 py-2 md:px-4">
         <Link
           href="/"
           className="flex items-center gap-2 rounded-full px-2 py-1 transition hover:brightness-105 hover:drop-shadow-[0_0_14px_rgba(176,224,230,0.55)]"

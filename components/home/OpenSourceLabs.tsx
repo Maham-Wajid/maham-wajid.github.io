@@ -19,30 +19,30 @@ export function OpenSourceLabs() {
         title="Open Source, Machine Learning & Engineering Labs"
         description="These public repositories sit below professional and evaluation work. ML projects are academic or exploratory, not production medical or agricultural systems."
       />
-      <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-2">
+      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
         {detailed.map((project) => (
-          <ProjectCard key={project.slug} project={project} />
+          <ProjectCard key={project.slug} project={project} dense />
         ))}
       </div>
       {compact.length ? (
-        <div className="mt-5 grid gap-4 md:grid-cols-2">
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
           {compact.map((project) => (
-            <GlassPanel key={project.slug} className="rounded-[22px] p-5">
-              <div className="mb-3 flex flex-wrap gap-2">
+            <GlassPanel key={project.slug} className="rounded-[20px] p-4">
+              <div className="mb-2 flex flex-wrap gap-1.5">
                 {project.category.map((item) => (
                   <CrystalBadge key={item}>{item}</CrystalBadge>
                 ))}
                 <CrystalBadge>Academic research card</CrystalBadge>
               </div>
-              <h3 className="text-lg font-semibold">{project.title}</h3>
-              <p className="mt-2 text-sm text-ink-700">{project.summary}</p>
+              <h3 className="text-base font-semibold md:text-lg">{project.title}</h3>
+              <p className="mt-1.5 text-xs text-ink-700 md:text-sm">{project.summary}</p>
               {project.repositoryUrl ? (
-                <div className="mt-4">
+                <div className="mt-3">
                   <CrystalButton
                     href={project.repositoryUrl}
                     variant="primary"
                     external
-                    className="!min-h-10 !px-3.5 !text-sm"
+                    className="!min-h-9 !px-3 !text-sm"
                   >
                     Public repository
                   </CrystalButton>

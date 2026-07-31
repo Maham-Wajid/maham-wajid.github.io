@@ -51,7 +51,7 @@ export function ArchitectureDiagram({
   }
 
   return (
-    <figure className="relative">
+    <figure className="relative w-full min-w-0">
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-ink-700">
           Scroll horizontally to view full flow
@@ -86,7 +86,7 @@ export function ArchitectureDiagram({
         role="region"
         aria-label={label}
         tabIndex={0}
-        className="overflow-x-auto overscroll-x-contain scroll-smooth pb-2 [-ms-overflow-style:none] [scrollbar-width:thin] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-neon [&::-webkit-scrollbar]:h-1.5 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-mist-300/80"
+        className="w-full max-w-full overflow-x-auto overscroll-x-contain scroll-smooth pb-2 [-ms-overflow-style:none] [scrollbar-width:thin] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-neon [&::-webkit-scrollbar]:h-1.5 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:bg-mist-300/80"
       >
         <ol className="flex min-w-max items-stretch gap-0 py-2">
           {steps.map((step, index) => {
