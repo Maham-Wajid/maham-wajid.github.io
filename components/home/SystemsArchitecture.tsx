@@ -14,7 +14,11 @@ export function SystemsArchitecture() {
         description="Capability groups use evidence-based maturity labels rather than invented percentage bars."
       />
       <GlassPanel className="p-6 md:p-8">
-        <ArchitectureDiagram steps={architectureFlow} />
+        <ArchitectureDiagram
+          steps={architectureFlow}
+          label="Systems architecture flow"
+          caption="Simplified conceptual diagram, not a proprietary architecture. Scroll sideways for full labels."
+        />
         <div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {skillGroups.map((group) => (
             <div key={group.title} className="rounded-[22px] border border-white/70 bg-white/45 p-4">

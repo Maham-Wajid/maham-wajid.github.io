@@ -1,5 +1,5 @@
-import Link from "next/link";
 import { CrystalBadge } from "@/components/crystal/CrystalBadge";
+import { CrystalButton } from "@/components/crystal/CrystalButton";
 import { GlassPanel } from "@/components/crystal/GlassPanel";
 import type { Project } from "@/lib/project-types";
 
@@ -13,9 +13,8 @@ export function ProjectCard({
   return (
     <GlassPanel
       as="article"
-      className={`flex h-full flex-col p-5 transition hover:-translate-y-0.5 hover:shadow-[0_28px_70px_rgba(57,100,133,0.18)] ${
-        compact ? "rounded-[22px]" : ""
-      }`}
+      neon
+      className={`flex h-full flex-col p-5 ${compact ? "rounded-[22px]" : ""}`}
     >
       <div className="mb-4 flex aspect-[16/10] items-center justify-center overflow-hidden rounded-[18px] bg-gradient-to-br from-ice-100 via-white/70 to-periwinkle/20">
         <ArchitectureMini lens={project.lens[0]} title={project.shortTitle ?? project.title} />
@@ -46,32 +45,49 @@ export function ProjectCard({
           </div>
         </>
       ) : null}
-      <div className="mt-auto flex flex-wrap gap-3 pt-5 text-sm font-semibold">
+      <div className="mt-auto flex flex-wrap gap-2 pt-5">
         {!project.compactCard ? (
-          <Link href={`/work/${project.slug}`} className="text-ink-900 underline-offset-4 hover:underline">
+          <CrystalButton
+            href={`/work/${project.slug}`}
+            variant="primary"
+            className="!min-h-10 !px-3.5 !text-sm"
+          >
             Case study
-          </Link>
+          </CrystalButton>
         ) : null}
         {project.repositoryUrl ? (
-          <a
+          <CrystalButton
             href={project.repositoryUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-ink-700 underline-offset-4 hover:underline"
+            variant="primary"
+            external
+            className="!min-h-10 !px-3.5 !text-sm"
           >
-            Repository
-          </a>
+            Public repository
+          </CrystalButton>
         ) : null}
         {project.demoUrl ? (
-          <a
+          <CrystalButton
             href={project.demoUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-ink-700 underline-offset-4 hover:underline"
+            variant="secondary"
+            external
+            className="!min-h-10 !px-3.5 !text-sm"
           >
             Demo
-          </a>
+          </CrystalButton>
         ) : null}
+        {(project.demoUrls ?? [])
+          .filter((url) => url !== project.demoUrl)
+          .map((url, index) => (
+            <CrystalButton
+              key={url}
+              href={url}
+              variant="ghost"
+              external
+              className="!min-h-10 !px-3.5 !text-sm"
+            >
+              Demo {index + 2}
+            </CrystalButton>
+          ))}
       </div>
     </GlassPanel>
   );

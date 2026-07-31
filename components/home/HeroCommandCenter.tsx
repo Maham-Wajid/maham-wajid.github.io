@@ -23,7 +23,7 @@ export function HeroCommandCenter() {
 
   return (
     <section className="section-frame pt-6 md:pt-10">
-      <GlassPanel neon className="relative overflow-hidden p-6 md:p-10">
+      <GlassPanel neon shell interactive={false} className="relative overflow-hidden p-6 md:p-10">
         <Glint />
         <div className="relative grid items-center gap-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
@@ -75,10 +75,10 @@ export function HeroCommandCenter() {
               size={34}
               gradientId="bf-hero-b"
             />
-            <div className="relative mx-auto aspect-[4/5] max-w-md overflow-hidden rounded-[28px] border border-white/80 bg-gradient-to-b from-white/70 to-ice-100/80 shadow-[0_24px_60px_rgba(57,100,133,0.18)]">
+            <div className="relative mx-auto aspect-[4/5] max-w-md overflow-hidden rounded-[28px] border border-white/80 liquid-glass liquid-tint-cyan shadow-[0_24px_60px_rgba(57,100,133,0.18)]">
               <div
                 aria-hidden="true"
-                className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(88,241,255,0.25),transparent_45%),radial-gradient(circle_at_70%_80%,rgba(185,167,255,0.2),transparent_40%)]"
+                className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(88,241,255,0.28),transparent_45%),radial-gradient(circle_at_70%_80%,rgba(185,167,255,0.22),transparent_40%)]"
               />
               <Image
                 src={siteConfig.portraits.avatar}

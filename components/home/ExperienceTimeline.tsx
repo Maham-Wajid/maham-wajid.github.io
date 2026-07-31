@@ -1,15 +1,16 @@
 import { GlassPanel } from "@/components/crystal/GlassPanel";
-import { SectionFrame } from "@/components/crystal/SectionFrame";
+import { SectionCard } from "@/components/crystal/SectionCard";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { experiences } from "@/lib/portfolio-data";
 
 export function ExperienceTimeline() {
   return (
-    <SectionFrame id="experience">
+    <SectionCard id="experience">
       <SectionHeading
+        className="!mb-6"
         eyebrow="Experience"
         title="A clear professional timeline."
-        description="Chronology and responsibilities follow verified CV evidence. Confidential internals stay unpublished."
+        description="Chronology combines verified CV roles with additional LinkedIn experience. Confidential internals stay unpublished."
       />
       <ol className="space-y-4">
         {experiences.map((item) => (
@@ -43,6 +44,6 @@ export function ExperienceTimeline() {
           </li>
         ))}
       </ol>
-    </SectionFrame>
+    </SectionCard>
   );
 }

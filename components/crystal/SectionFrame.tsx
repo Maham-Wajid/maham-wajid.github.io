@@ -10,7 +10,7 @@ export function SectionFrame({
   id?: string;
 }) {
   return (
-    <section id={id} className={`section-frame py-12 md:py-16 ${className}`}>
+    <section id={id} className={`section-frame py-8 md:py-10 ${className}`}>
       {children}
     </section>
   );

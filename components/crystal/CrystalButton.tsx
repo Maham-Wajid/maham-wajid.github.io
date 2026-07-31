@@ -33,20 +33,20 @@ export function CrystalButton({
     if (isExternal) {
       return (
         <a href={href} className={classes} target="_blank" rel="noopener noreferrer">
-          {children}
+          <span>{children}</span>
         </a>
       );
     }
     return (
       <Link href={href} className={classes}>
-        {children}
+        <span>{children}</span>
       </Link>
     );
   }
 
   return (
     <button type={type} className={classes} {...rest}>
-      {children}
+      <span>{children}</span>
     </button>
   );
 }

@@ -9,9 +9,9 @@ export function CrystalBadge({
 }) {
   return (
     <span
-      className={`inline-flex items-center rounded-full border border-white/80 bg-white/55 px-3 py-1 text-xs font-semibold tracking-wide text-ink-700 ${className}`}
+      className={`liquid-glass inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold tracking-wide text-ink-700 shadow-[0_0_14px_rgba(88,241,255,0.14)] transition hover:shadow-[0_0_20px_rgba(88,241,255,0.28)] ${className}`}
     >
-      {children}
+      <span className="relative z-[1]">{children}</span>
     </span>
   );
 }

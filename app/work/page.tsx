@@ -1,3 +1,4 @@
+import { SystemsArchitecture } from "@/components/home/SystemsArchitecture";
 import { SectionFrame } from "@/components/crystal/SectionFrame";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { ProjectFilter } from "@/components/work/ProjectFilter";
@@ -12,16 +13,19 @@ export const metadata = createPageMetadata({
 });
 
 export default function WorkPage() {
-  const listable = projects.filter((project) => !project.compactCard || project.secondaryLab);
+  const listable = projects.filter((project) => !project.compactCard);
 
   return (
-    <SectionFrame className="pt-8">
-      <SectionHeading
-        eyebrow="Work"
-        title="Case studies and engineering labs."
-        description="Filter by systems engineering, AI evaluation or product/HCI. Compact research cards remain available in the labs section."
-      />
-      <ProjectFilter projects={listable.filter((p) => !p.compactCard)} />
-    </SectionFrame>
+    <>
+      <SectionFrame className="pt-8">
+        <SectionHeading
+          eyebrow="Work"
+          title="Case studies and engineering delivery."
+          description="Filter by systems engineering, AI evaluation or product/HCI. Compact research cards live in Lab."
+        />
+        <ProjectFilter projects={listable} />
+      </SectionFrame>
+      <SystemsArchitecture />
+    </>
   );
 }

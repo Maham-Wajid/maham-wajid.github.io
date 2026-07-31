@@ -15,14 +15,18 @@ export function AIEvaluationLab() {
       <SectionHeading
         eyebrow="AI Evaluation Lab"
         title="A transparent console for inspecting coding-agent behaviour."
-        description="Evaluation work focuses on task design, reliability review and structured feedback — not claims of training foundation models directly."
+        description="Evaluation work focuses on task design, reliability review and structured feedback, not claims of training foundation models directly."
       />
       <GlassPanel neon className="p-6 md:p-8">
         <div className="grid gap-8 lg:grid-cols-12">
           <div className="lg:col-span-7">
             <p className="crystal-label">Evaluation process</p>
             <div className="mt-4">
-              <ArchitectureDiagram steps={evaluationProcess} />
+              <ArchitectureDiagram
+                steps={evaluationProcess}
+                label="AI evaluation process"
+                caption="Scroll sideways to read every evaluation stage in full."
+              />
             </div>
             <div className="mt-6 flex flex-wrap gap-2">
               {evaluationCapabilities.map((item) => (

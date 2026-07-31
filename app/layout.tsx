@@ -1,18 +1,22 @@
 import type { Metadata } from "next";
-import { Outfit, Source_Sans_3 } from "next/font/google";
+import { Bodoni_Moda, IBM_Plex_Serif } from "next/font/google";
 import { PageShell } from "@/components/layout/PageShell";
 import { siteConfig } from "@/lib/portfolio-data";
 import "./globals.css";
 
-const display = Outfit({
+/** High-contrast fashion serif — “Bella” / Bodoni Moda from the fonts reference */
+const display = Bodoni_Moda({
   variable: "--font-display",
   subsets: ["latin"],
+  weight: ["500", "600", "700"],
   display: "swap",
 });
 
-const body = Source_Sans_3({
+/** Body copy — [IBM Plex Serif](https://fonts.google.com/specimen/IBM+Plex+Serif) */
+const body = IBM_Plex_Serif({
   variable: "--font-body",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
   display: "swap",
 });
 

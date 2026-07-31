@@ -36,8 +36,8 @@ export function ProjectFilter({ projects }: { projects: Project[] }) {
               aria-selected={selected}
               className={`rounded-full border px-4 py-2 text-sm font-semibold transition ${
                 selected
-                  ? "border-cyan-neon/50 bg-white text-ink-900 shadow-sm"
-                  : "border-white/70 bg-white/40 text-ink-700 hover:bg-white/70"
+                  ? "border-cyan-neon/80 bg-white text-ink-900 shadow-[0_0_22px_rgba(88,241,255,0.35)]"
+                  : "border-cyan-neon/30 bg-white/40 text-ink-700 hover:border-cyan-neon/70 hover:bg-white/75 hover:shadow-[0_0_16px_rgba(88,241,255,0.22)]"
               }`}
               onClick={() => setActive(filter.id)}
             >

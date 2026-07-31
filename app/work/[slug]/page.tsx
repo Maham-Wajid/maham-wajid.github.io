@@ -170,6 +170,13 @@ export default async function CaseStudyPage({
             Demo
           </CrystalButton>
         ) : null}
+        {(project.demoUrls ?? [])
+          .filter((url) => url !== project.demoUrl)
+          .map((url, index) => (
+            <CrystalButton key={url} href={url} variant="ghost" external>
+              Demo {index + 2}
+            </CrystalButton>
+          ))}
         <CrystalButton href="/work" variant="ghost">
           Back to work
         </CrystalButton>

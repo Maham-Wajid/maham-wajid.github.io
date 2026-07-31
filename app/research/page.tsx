@@ -1,3 +1,4 @@
+import { ProductHCISection } from "@/components/home/ProductHCISection";
 import { GlassPanel } from "@/components/crystal/GlassPanel";
 import { SectionFrame } from "@/components/crystal/SectionFrame";
 import { SectionHeading } from "@/components/ui/SectionHeading";
@@ -24,27 +25,30 @@ const themes = [
     body: "Prefer verified claims, visible failure states, traceable decisions and human oversight over spectacle.",
   },
   {
-    title: "Neurointerfaces & Emerging Interaction Systems — Research Interest",
+    title: "Neurointerfaces & Emerging Interaction Systems: Research Interest",
     body: "Explored as a research interest only. This is not professional neurointerface design experience, and no EEG, neurotechnology delivery or related publications are claimed.",
   },
 ];
 
 export default function ResearchPage() {
   return (
-    <SectionFrame className="pt-8">
-      <SectionHeading
-        eyebrow="Research"
-        title="Technical research, HCI and emerging interaction interests."
-        description="These themes connect systems reliability, evaluation discipline and human-centred technology. Interests are labelled carefully and are not inflated into credentials."
-      />
-      <div className="grid gap-4 md:grid-cols-2">
-        {themes.map((theme) => (
-          <GlassPanel key={theme.title} className="rounded-[24px] p-6">
-            <h2 className="text-xl font-semibold">{theme.title}</h2>
-            <p className="mt-3 text-sm text-ink-700">{theme.body}</p>
-          </GlassPanel>
-        ))}
-      </div>
-    </SectionFrame>
+    <>
+      <ProductHCISection />
+      <SectionFrame>
+        <SectionHeading
+          eyebrow="Research themes"
+          title="Technical research, HCI and emerging interaction interests."
+          description="These themes connect systems reliability, evaluation discipline and human-centred technology. Interests are labelled carefully and are not inflated into credentials."
+        />
+        <div className="grid gap-4 md:grid-cols-2">
+          {themes.map((theme) => (
+            <GlassPanel key={theme.title} className="rounded-[24px] p-6">
+              <h2 className="text-xl font-semibold">{theme.title}</h2>
+              <p className="mt-3 text-sm text-ink-700">{theme.body}</p>
+            </GlassPanel>
+          ))}
+        </div>
+      </SectionFrame>
+    </>
   );
 }

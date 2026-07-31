@@ -36,7 +36,7 @@ export function RoleLensSwitcher() {
               type="button"
               aria-pressed={selected}
               onClick={() => setActive(lens.id)}
-              className="text-left"
+              className="cursor-pointer text-left"
             >
               <GlassPanel
                 neon={selected}

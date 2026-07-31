@@ -37,6 +37,7 @@ export type Project = {
   publicStatus: PublicStatus;
   repositoryUrl?: string;
   demoUrl?: string;
+  demoUrls?: string[];
   image?: string;
   featured: boolean;
   secondaryLab?: boolean;
@@ -70,11 +71,44 @@ export type Recognition = {
   title: string;
   org: string;
   description: string;
+  image?: string;
 };
 
 export type Certification = {
   title: string;
   issuer: string;
+  issued?: string;
+  credentialUrl?: string;
+  image?: string;
+  fileUrl?: string;
+};
+
+export type Testimonial = {
+  quote: string;
+  name: string;
+  relationship: string;
+  linkedinUrl?: string;
+};
+
+export type LanguageProficiency = {
+  language: string;
+  level: string;
+};
+
+export type Volunteering = {
+  org: string;
+  role: string;
+  dateRange: string;
+  location?: string;
+};
+
+export type TeachingExperience = {
+  title: string;
+  org: string;
+  duration: string;
+  summary: string;
+  contributions: string[];
+  impact: string;
 };
 
 export type SkillItem = {
