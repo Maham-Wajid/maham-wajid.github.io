@@ -28,6 +28,7 @@ export default function AboutPage() {
         frameClassName="!overflow-visible !pt-8 !pb-6 md:!pt-10 md:!pb-8"
       >
         <div className="relative overflow-visible pb-2 lg:pb-0">
+          {/* Intro: eyebrow → title → lead */}
           <div className="relative z-[1] max-w-full lg:max-w-[56%]">
             <SectionHeading
               className="!mb-4"
@@ -35,6 +36,27 @@ export default function AboutPage() {
               title="Career story and working principles."
               description={aboutStory.intro}
             />
+          </div>
+
+          {/* Portrait: between intro and body on mobile; right column on desktop */}
+          <div className="pointer-events-none relative z-[4] mx-auto flex h-[380px] w-full max-w-[240px] items-end justify-center sm:h-[400px] sm:max-w-[260px] md:h-[420px] lg:pointer-events-auto lg:absolute lg:-right-2 lg:top-0 lg:mt-0 lg:h-[520px] lg:max-w-none lg:w-[40%]">
+            <div className="relative flex h-full w-full items-end justify-center">
+              <div className="figure-pop-glow" aria-hidden="true" />
+              <div className="figure-pop-ground" aria-hidden="true" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={siteConfig.portraits.professional}
+                alt="Professional portrait of Maham Wajid"
+                width={265}
+                height={561}
+                className="figure-pop relative z-[2] h-full w-auto max-h-full select-none bg-transparent object-contain object-bottom"
+                draggable={false}
+              />
+            </div>
+          </div>
+
+          {/* Body copy: below portrait on mobile; continues under intro on desktop */}
+          <div className="relative z-[1] mt-6 max-w-full lg:mt-0 lg:max-w-[56%]">
             <GlassPanel className="flex flex-col justify-between gap-3 p-4 md:gap-4 md:p-5">
               <div className="space-y-2.5">
                 {aboutStory.body.map((paragraph) => (
@@ -50,22 +72,6 @@ export default function AboutPage() {
                 {siteConfig.headline}
               </p>
             </GlassPanel>
-          </div>
-
-          <div className="pointer-events-none relative z-[4] mx-auto mt-2 flex h-[420px] max-w-[260px] items-end justify-center lg:pointer-events-auto lg:absolute lg:-right-2 lg:top-0 lg:mt-0 lg:h-[520px] lg:max-w-none lg:w-[40%]">
-            <div className="relative flex h-full w-full items-end justify-center">
-              <div className="figure-pop-glow" aria-hidden="true" />
-              <div className="figure-pop-ground" aria-hidden="true" />
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={siteConfig.portraits.professional}
-                alt="Professional portrait of Maham Wajid"
-                width={265}
-                height={561}
-                className="figure-pop relative z-[2] h-full w-auto max-h-full select-none bg-transparent object-contain object-bottom"
-                draggable={false}
-              />
-            </div>
           </div>
         </div>
       </SectionCard>
